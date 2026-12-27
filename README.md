@@ -1,6 +1,36 @@
 # drama
 The reason why grocy-ng was created.
 
+![](./word_cloud.svg)
+
+## Community feedback on maintainer's attitude
+
+> the Grocy API is quite a mess. Sadly, from what I read so far in the Grocy issues, the maintainer doesn't seem to be that open
+
+— [@markusressel](https://github.com/markusressel), [Mar 26th 2020](https://github.com/SebRut/pygrocy/pull/83#issuecomment-604465182)
+
+> the developer's handling of suggestions not always pleasant, so I feel rather less motivated to make further suggestions
+
+— [@Saturo78](https://github.com/Saturo78), [Jan 8th 2022](https://github.com/patzly/grocy-android/issues/357#issuecomment-1007925523)
+
+> the Grocy maintainer is simply a rude person. I reported a couple of stuff on his side and I got almost spit on the face
+
+> He's just interested [in] his own uses, doesn't care for bugs or suggestions [...] no one will bother sending improvements for something he works so hard to keep walled to his own, small mind
+
+— [@igorsantos07](https://github.com/igorsantos07), [Apr 16th 2024](https://github.com/hassio-addons/app-grocy/issues/430#issuecomment-2059965914), [May 19th 2024](https://github.com/hassio-addons/app-grocy/issues/430#issuecomment-2119056827)
+
+> I really liked grocy until I asked a question and the dev unloaded at me and then banned me from the subreddit.
+
+— [@agent_mick](https://old.reddit.com/user/agent_mick), [March 11th 2025](https://old.reddit.com/r/selfhosted/comments/1j306sa/grocery_tracking_projects/mhamdxl/)
+
+> i do not recommend using grocy, especially the developer with zero criticism acceptance
+
+— [@ctrlaltndel](https://old.reddit.com/user/ctrlaltndel), [Feb 23rd 2026](https://old.reddit.com/r/selfhosted/comments/1rctn9m/grocy_integration_to_mealie/o714xnz/)
+
+> I received a very rude reply from the maintainer, blaming me and refusing to look at the issue, insta-closing it, despite having everything he needed to reproduce the issue.  Not exactly the level of gratitude one expects for the work one puts into helping others fix problems in their projects.
+
+— [@Rudd-O](https://github.com/Rudd-O), [Feb 25th 2026](https://rudd-o.com/linux-and-free-software/grocy-users-update-to-sqlite-3.50)
+
 ## Deleted issue threads
 
 Count : 59 / 2,694 as of 2026-12-27
