@@ -13,6 +13,10 @@ The reason why grocy-ng was created.
 
 — [@Saturo78](https://github.com/Saturo78), [Jan 8th 2022](https://github.com/patzly/grocy-android/issues/357#issuecomment-1007925523)
 
+> Grocy is just ludicrously complex [...] With rude developers who always know better than everyone else
+
+— [@stooovie](https://lemmy.world/u/stooovie), [Aug 20th 2023](https://lemmy.world/comment/2598288)
+
 > the Grocy maintainer is simply a rude person. I reported a couple of stuff on his side and I got almost spit on the face
 
 > He's just interested [in] his own uses, doesn't care for bugs or suggestions [...] no one will bother sending improvements for something he works so hard to keep walled to his own, small mind
@@ -30,6 +34,10 @@ The reason why grocy-ng was created.
 > I received a very rude reply from the maintainer, blaming me and refusing to look at the issue, insta-closing it, despite having everything he needed to reproduce the issue.  Not exactly the level of gratitude one expects for the work one puts into helping others fix problems in their projects.
 
 — [@Rudd-O](https://github.com/Rudd-O), [Feb 25th 2026](https://rudd-o.com/linux-and-free-software/grocy-users-update-to-sqlite-3.50)
+
+> it was overly convoluted for simple pantry management in my opinion, and everytime I interacted with the developer he was a dick. It’s solid software though
+
+— [@ShutUpWesley](https://piefed.zip/u/ShutUpWesley), [Sep 17th 2026](https://piefed.zip/post/1830440/comment/7133820)
 
 ## Deleted issue threads
 
